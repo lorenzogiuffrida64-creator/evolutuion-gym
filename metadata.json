@@ -1,0 +1,7 @@
+{
+  "name": "Evolution Gym Enna",
+  "description": "Sito web professionale per Evolution Gym Enna del Dott. Ivan Fulco. Un design moderno e ad alto tasso di conversione per il fitness di alta qualità.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
